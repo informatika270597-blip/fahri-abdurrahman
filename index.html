@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TokoKita — Belanja Online Mudah & Aman</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🛍️</div>
+        Toko<span>Kita</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Beranda</a></li>
+        <li><a href="#kategori-section">Kategori</a></li>
+        <li><a href="produk.html">Produk</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="searchToggleBtn" title="Cari Produk">🔍</button>
+        <a href="checkout.html" class="icon-btn" title="Keranjang Belanja">
+          🛒
+          <span class="cart-badge">0</span>
+        </a>
+        <button type="button" class="icon-btn" id="accountBtn" title="Akun Saya">👤</button>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav-search-bar" id="navSearchBar">
+      <div class="container">
+        <form class="nav-search-form" id="navSearchForm">
+          <input type="text" id="navSearchInput" placeholder="Cari produk elektronik, fashion, aksesoris..." required>
+          <button type="submit" class="btn btn-primary btn-sm">Cari</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">✨ Promo Spesial Hari Ini • Gratis Ongkir</span>
+        <h1>Belanja Online Mudah &amp; Aman</h1>
+        <p>Temukan produk favoritmu dengan harga terbaik! Koleksi pilihan elektronik, fashion, aksesoris, hingga perlengkapan harian terpercaya.</p>
+        <div class="hero-buttons">
+          <a href="produk.html" class="btn btn-accent">Belanja Sekarang →</a>
+          <a href="#kategori-section" class="btn btn-outline" style="border-color: #fff; color: #fff;">Jelajahi Kategori</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>10K+</h3>
+            <span>Pelanggan Puas</span>
+          </div>
+          <div class="stat-item">
+            <h3>100%</h3>
+            <span>Produk Original</span>
+          </div>
+          <div class="stat-item">
+            <h3>24/7</h3>
+            <span>Layanan Bantuan</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card-showcase">
+          <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=900&q=80" alt="Belanja Online di TokoKita">
+        </div>
+        <div class="floating-promo">
+          <div class="floating-icon">⚡</div>
+          <div>
+            <strong style="display: block; font-size: 0.92rem;">Pengiriman Cepat</strong>
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Garansi aman sampai tujuan</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAGIAN KATEGORI PRODUK (TERSENDIRI) -->
+  <section class="section category-section" id="kategori-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Kategori Pilihan</h2>
+          <p class="section-subtitle">Pilih kategori produk sesuai kebutuhan harian Anda</p>
+        </div>
+        <a href="produk.html" class="btn btn-outline btn-sm">Lihat Semua Katalog</a>
+      </div>
+
+      <div class="category-grid">
+        <a href="produk.html?kategori=Elektronik" class="category-card">
+          <div class="category-icon">🎧</div>
+          <h3>Elektronik</h3>
+          <p>Audio, smartwatch &amp; gadget modern</p>
+        </a>
+
+        <a href="produk.html?kategori=Fashion" class="category-card">
+          <div class="category-icon">👕</div>
+          <h3>Fashion</h3>
+          <p>Jaket, kemeja &amp; sepatu kasual</p>
+        </a>
+
+        <a href="produk.html?kategori=Aksesoris" class="category-card">
+          <div class="category-icon">🎒</div>
+          <h3>Aksesoris</h3>
+          <p>Tas ransel, kacamata &amp; dompet</p>
+        </a>
+
+        <a href="produk.html?kategori=Perlengkapan" class="category-card">
+          <div class="category-icon">🏠</div>
+          <h3>Perlengkapan</h3>
+          <p>Tumbler, lampu meja &amp; organizer</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAGIAN PRODUK TERBARU -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Produk Terbaru &amp; Terlaris</h2>
+          <p class="section-subtitle">Rekomendasi produk pilihan terbaik minggu ini</p>
+        </div>
+        <a href="produk.html" class="btn btn-primary btn-sm">Semua Produk →</a>
+      </div>
+
+      <div class="product-grid" id="latestProductsGrid">
+        <!-- Diisi otomatis oleh js/script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo footer-logo">
+          <div class="logo-icon">🛍️</div>
+          Toko<span>Kita</span>
+        </a>
+        <p style="font-size: 0.9rem; line-height: 1.7;">
+          Platform e-commerce modern terpercaya untuk memenuhi berbagai kebutuhan elektronik, fashion, aksesoris, dan perlengkapan sehari-hari Anda.
+        </p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="TikTok">TT</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="#kategori-section">Kategori</a></li>
+          <li><a href="produk.html">Katalog Produk</a></li>
+          <li><a href="checkout.html">Keranjang &amp; Checkout</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Kategori</h4>
+        <ul>
+          <li><a href="produk.html?kategori=Elektronik">Elektronik</a></li>
+          <li><a href="produk.html?kategori=Fashion">Fashion</a></li>
+          <li><a href="produk.html?kategori=Aksesoris">Aksesoris</a></li>
+          <li><a href="produk.html?kategori=Perlengkapan">Perlengkapan</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Hubungi Kami</h4>
+        <ul>
+          <li>📍 Jl. Sudirman No. 88, Jakarta</li>
+          <li>📞 +62 812-3456-7890</li>
+          <li>✉️ halo@tokokita.id</li>
+          <li>🕒 Senin – Minggu (08.00 – 21.00)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        &copy; 2026 TokoKita Indonesia. Seluruh Hak Cipta Dilindungi.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
